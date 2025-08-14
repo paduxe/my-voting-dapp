@@ -11,6 +11,6 @@ module.exports = {
     }
   },
   etherscan: {
-    apiKey: "CEB9C79S4KAVQV7ZD96NANRHIUDVG55T3F",
+    apiKey: "xxxxxxxxxxxxxxxxxx",
   },
 };
